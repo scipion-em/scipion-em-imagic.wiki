@@ -10,7 +10,7 @@ scipion test tests.em.workflows.test_workflow_imagicMSA.TestImagicWorkflow
 
 ## Supported versions
 
-Since almost with every version of IMAGIC software user interaction with IMAGIC programs is changed, we came up with a way to provide multiple version support. In `imagic/scripts` directory you have a folder for each corresponding version, that contains batch scripts similar to those used by IMAGIC. This way one can create a similar script specific to a certain version. At this moment, versions 110308 (Mar 2011) and 160418 (Apr 2016) are supported. If you experience any problems or need help with adapting scripts for your IMAGIC version, do not hesitate to [Contact us](https://github.com/I2PC/scipion/wiki/Contact-Us).
+Since almost with every version of IMAGIC software user interaction with IMAGIC programs is changed, we came up with a way to provide multiple version support. In `imagic/scripts` directory you have a folder for each corresponding version, that contains batch scripts similar to those used by IMAGIC. This way one can create a similar script specific to a certain version. At this moment, versions 110308 (Mar 2011), 160418 (Apr 2016) and 180311 (Mar 2018) are supported. If you experience any problems or need help with adapting scripts for your IMAGIC version, do not hesitate to [Contact us](https://github.com/I2PC/scipion/wiki/Contact-Us).
 
 ## Protocols
 
