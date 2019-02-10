@@ -2,7 +2,7 @@ This plugin includes two protocols to provide wrappers around Multivariate Stati
 
 ## Installation
 
-You will need to use [2.0](https://github.com/I2PC/scipion/releases/tag/v2.0) version of Scipion to be able to run these protocols. Don't forget to set *IMAGIC_HOME* in `scipion.conf` file to the folder where the IMAGIC is installed (it is the same as *IMAGIC_ROOT* variable in your shell environment). If you want to use MPI-based parallel job execution, make sure you have `openmpi` directory inside IMAGIC installation folder.
+You will need to use [2.0](https://github.com/I2PC/scipion/releases/tag/v2.0) version of Scipion to be able to run these protocols. Default installation path assumed is `software/em/imagic-180311`, if you want to change it, set *IMAGIC_HOME* in `scipion.conf` file to the folder where the IMAGIC is installed (it is the same as *IMAGIC_ROOT* variable in your shell environment). If you want to use MPI-based parallel job execution, make sure you have `openmpi` directory inside IMAGIC installation folder.
 To check the installation, simply run the following Scipion test:
 ```
 scipion test tests.em.workflows.test_workflow_imagicMSA.TestImagicWorkflow
@@ -10,7 +10,7 @@ scipion test tests.em.workflows.test_workflow_imagicMSA.TestImagicWorkflow
 
 ## Supported versions
 
-Since almost with every version of IMAGIC software user interaction with IMAGIC programs is changed, we came up with a way to provide multiple version support. In `imagic/scripts` directory you have a folder for each corresponding version, that contains batch scripts similar to those used by IMAGIC. This way one can create a similar script specific to a certain version. At this moment, versions 110308 (Mar 2011), 160418 (Apr 2016) and 180311 (Mar 2018) are supported. If you experience any problems or need help with adapting scripts for your IMAGIC version, do not hesitate to [Contact us](https://github.com/I2PC/scipion/wiki/Contact-Us).
+Since almost with every version of IMAGIC software user interaction with IMAGIC programs is changed, we came up with a way to provide multiple version support. In `imagic/scripts` directory you have a folder for each corresponding version, that contains batch scripts similar to those used by IMAGIC. This way one can create a similar script specific to a certain version. At this moment, versions 110308 (Mar 2011), 160418 (Apr 2016) and 180311 (Mar 2018) are supported. If you experience any problems or need help with adapting scripts for your IMAGIC version, do not hesitate to [Contact us](https://github.com/I2PC/scipion/wiki/Contact-Us). Besides editing scripts directory you would need to add version number to `_supportedVersions` list in file `imagic/__init__.py` and add IMAGIC_HOME variable to `scipion.conf` if necessary.
 
 ## Protocols
 
